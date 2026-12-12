@@ -1,0 +1,11 @@
+# Tarificación y suscripción
+
+> Cómo una aseguradora le pone precio a cada riesgo y decide a quién aceptar, contado para cualquier área: factores de riesgo y tarifa, el precio final, el motor de tarifas y sus versiones, las reglas de suscripción, la suscripción automática y la manual, los datos externos (buró, registros, geografía, telemática y clima), precios y pruebas A/B en seguros, y el gobierno de los modelos.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/tarificacion-y-suscripcion/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/tarificacion-y-suscripcion/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/tarificacion-y-suscripcion/temario.md)
